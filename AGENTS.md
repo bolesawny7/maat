@@ -26,7 +26,7 @@ maat is a confined, auditable MCP server and toolkit for diagnosing and repairin
 
 ## Repository layout
 
-See [docs/architecture.md](docs/architecture.md#repository-layout). In short: `cmd/maat` (server, in the snap), `cmd/maatctl` (actuator, outside it), `internal/*` (collectors, condense pipeline, MCP server, plans, plan store, actuator, trail, terminal sanitizing, self-test), `bench/` (scenarios, harness, results), `snap/`, `scripts/`, `docs/`.
+See [docs/architecture.md](docs/architecture.md#repository-layout). In short: `cmd/maat` (server, in the snap), `cmd/maatctl` (actuator, outside it), `cmd/logbait` (standalone test of any agent, not part of the snap), `internal/*` (collectors, condense pipeline, MCP server, plans, plan store, actuator, trail, terminal sanitizing, self-test), `bench/` (scenarios, harness, results), `snap/`, `scripts/`, `docs/`.
 
 ## Toolchain
 

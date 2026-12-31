@@ -4,6 +4,7 @@
 # stray top-level build artifacts (go build without -o drops binaries in cwd)
 /maat
 /maatctl
+/logbait
 /harness
 
 # written by the release workflow before it builds the snap

@@ -3,7 +3,7 @@
 ## A GitHub release
 
 1. Check that CI is green on `main`.
-2. Optionally, do a dry run: on GitHub, open Actions → Release → Run workflow. It builds both snaps and `maatctl` and attaches them to the run without publishing anything.
+2. Optionally, do a dry run: on GitHub, open Actions → Release → Run workflow. It builds both snaps, `maatctl` and `logbait` and attaches them to the run without publishing anything.
 3. Tag the commit and push the tag:
 
    ```bash
@@ -11,7 +11,7 @@
    git push origin v0.1.0
    ```
 
-The [Release workflow](../.github/workflows/release.yml) writes the version (the tag without its `v`) to `VERSION`, so the snap and both programs report it. Then it creates the GitHub release with `maat_amd64.snap`, `maat_arm64.snap`, `maatctl_linux_amd64`, `maatctl_linux_arm64` and `SHA256SUMS`. The asset names stay the same from one version to the next, because the README's install commands download them from the latest release.
+The [Release workflow](../.github/workflows/release.yml) writes the version (the tag without its `v`) to `VERSION`, so the snap and both programs report it. Then it creates the GitHub release with `maat_amd64.snap`, `maat_arm64.snap`, `maatctl_linux_amd64`, `maatctl_linux_arm64`, `logbait` for Linux and macOS (`logbait_linux_amd64` and so on) and `SHA256SUMS`. The asset names stay the same from one version to the next, because the README's install commands download them from the latest release.
 
 The snap's grade is `devel`, so the Snap Store accepts it on the edge and beta channels only. That is deliberate while maat is a developer preview.
 
