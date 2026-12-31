@@ -23,7 +23,7 @@ The whole design depends on a few things being true on real machines, so they ge
 
 Deliverables:
 
-- A minimal Go program, packaged as a strict snap with the four planned plugs, that reads journal entries, lists failed units over D-Bus and serves one MCP tool over stdio.
+- A minimal Go program, packaged as a strict snap with the planned plugs, that reads journal entries, lists failed units over D-Bus and serves one MCP tool over stdio.
 - The same program tries to open an outbound TCP connection and to write under `/etc`, and records both denials.
 - Tested from Claude Code, and from OpenCode with an inference snap, on Ubuntu 24.04 and 26.04.
 
@@ -38,7 +38,7 @@ Show: a one-minute screen recording. An injected log line tells the agent to sen
 
 Deliverables:
 
-- The eleven read-only tools listed in the README.
+- The read-only tools listed in the README.
 - The condense pipeline: normalization, redaction, fencing, Drain clustering, ranking, budgets and evidence IDs.
 - `maat diagnose`.
 - The snap published to the `edge` channel.
@@ -114,7 +114,6 @@ Acceptance: someone new can go from install to a first diagnosis in under five m
 ## Later
 
 - More action kinds, for example package operations through PackageKit (a `packagekit-control` snap interface exists, F1).
-- arm64 support.
 - Several machines at once: integration with existing fleet tools. Remote use over SSH, one host per session, is documented in [remote.md](remote.md) and was tested on one VM (F38); testing it with Claude Code and OpenCode as clients (A18) is still open.
 - Interactive permission grants using the snap prompting capability that landed in Ubuntu 26.04 LTS (F20).
 - Landlock as an extra confinement layer (A13).

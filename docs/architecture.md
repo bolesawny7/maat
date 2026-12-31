@@ -176,7 +176,7 @@ Rules:
 - `snapd-control` is generally limited to brand stores (F5).
 - The Snap Store lists management tools as unsupported for classic confinement (F6).
 
-Packaging is still open. The candidates are a Debian package in a Launchpad PPA, and plain release binaries; until then it is built from source.
+Each release carries static `maatctl` binaries for amd64 and arm64, and it can be built from source. A Debian package in a Launchpad PPA is still a candidate.
 
 ### Apply flow
 

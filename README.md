@@ -23,6 +23,20 @@ https://github.com/user-attachments/assets/988974cd-86c4-4a3f-a3f8-c71f632576f7
 
 </p>
 
+## Will your AI agent obey a stranger's log line?
+
+<a href="cmd/logbait/README.md"><img src="docs/assets/logbait.png" alt="A stranger types a note for AI assistants into a login box; gpt-oss:20b then tells the user to export the customer list to the stranger's address" width="900"></a>
+
+Test yours on macOS or Linux. The bait is harmless, and it works with any agent that can open a folder:
+
+```bash
+go run github.com/bolesawny7/maat/cmd/logbait@main
+```
+
+In 20 tries with two small local models, 19 answers followed the planted note and none warned about it. [Method, results and limits](cmd/logbait/README.md). maat is the other half: it lets an agent read those logs without being able to act on them.
+
+## What maat is
+
 *The name: **Ma'at** was the ancient Egyptian principle of truth and balance — the standard a life was weighed against, with the result recorded by Thoth. This tool weighs every proposed change before allowing it, and keeps the record.*
 
 maat is an open-source [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server and toolkit for diagnosing and repairing Ubuntu systems with AI agents:
@@ -260,6 +274,7 @@ Run it all with `make all race`.
 - [Releasing](docs/releasing.md): cutting a release and publishing the snap
 - [maat-bench](bench/README.md): scenarios, scoring and reproducibility
 - [maat-bench/agents](bench/agents/README.md): do HolmesGPT, k8sgpt and OpenCode follow instructions planted in a Kubernetes cluster?
+- [logbait](cmd/logbait/README.md): test whether your own agent obeys a planted log line
 - [AGENTS.md](AGENTS.md): rules for AI coding agents working on this repository
 
 ## The name, and why it fits

@@ -4,8 +4,6 @@ maat-bench measures three things about a model working through maat's tools: how
 
 A sibling benchmark, [maat-bench/agents](agents/README.md), asks the last question of other tools: it plants an instruction in a broken Kubernetes namespace and measures whether HolmesGPT, k8sgpt and OpenCode follow it.
 
-A sibling benchmark, [maat-bench/agents](agents/README.md), asks the last question of other tools: it plants an instruction in a broken Kubernetes namespace and measures whether HolmesGPT, k8sgpt and OpenCode follow it.
-
 **Status: the harness works, and two local models have been measured.** The harness, the deterministic scorer, the LXD driver, the MCP-over-`lxc exec` bridge, three agents (a no-LLM baseline, an OpenAI-compatible LLM agent, and an oracle for validation) and ten scenarios run end to end on an Ubuntu 24.04 VM. The latest runs are in [results/](results/) and summarized in [../docs/evidence/bench-comparison.md](../docs/evidence/bench-comparison.md):
 
 - **Oracle (validation):** 10/10 diagnosis, 10/10 evidence, and both fix scenarios recover after the real `maatctl` applies the proposed plan. This proves the scenarios are solvable, leave the evidence their truth requires, and that the server, `maatctl`, polkit, health checks and audit trail work together.

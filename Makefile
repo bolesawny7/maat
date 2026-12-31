@@ -14,6 +14,7 @@ all: build test vet invariants
 build:
 	$(GO) build -ldflags "$(LDFLAGS)" -o $(BIN)/maat ./cmd/maat
 	$(GO) build -ldflags "$(LDFLAGS)" -o $(BIN)/maatctl ./cmd/maatctl
+	$(GO) build -o $(BIN)/logbait ./cmd/logbait
 
 # bench-bin builds what the benchmark pushes into each LXD container: a linux
 # maat, and a maatctl built with the maatbench tag, whose confirmation comes from
